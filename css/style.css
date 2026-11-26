@@ -1,0 +1,2191 @@
+/* ==========================================================================
+   PawCare — Cat Clinic, Grooming & Hotel
+   Stylesheet Utama (style.css)
+   Dibuat oleh: Amar Ramdani (NIM: 2503010084)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   0. GOOGLE FONTS IMPORT
+   -------------------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+/* --------------------------------------------------------------------------
+   1. CSS CUSTOM PROPERTIES (Design Tokens)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Warna Utama */
+  --amar-bg-main: #FAF8F5;
+  --amar-bg-alt: #F2EDE6;
+  --amar-surface: #FFFFFF;
+  --amar-text-primary: #26221F;
+  --amar-text-secondary: #6B635C;
+  --amar-accent: #A6755B;
+  --amar-accent-dark: #8A5D46;
+  --amar-sage: #7A8E80;
+  --amar-border: #E7DFD5;
+  --amar-shadow-soft: 0 10px 30px rgba(38, 34, 31, 0.05);
+  --amar-shadow-md: 0 15px 40px rgba(38, 34, 31, 0.08);
+  --amar-shadow-lg: 0 20px 60px rgba(38, 34, 31, 0.12);
+
+  /* Border Radius */
+  --amar-radius-sm: 8px;
+  --amar-radius-md: 16px;
+  --amar-radius-lg: 24px;
+
+  /* Tipografi */
+  --amar-font-heading: 'Playfair Display', Georgia, serif;
+  --amar-font-body: 'Plus Jakarta Sans', sans-serif;
+
+  /* Spacing */
+  --amar-section-py: 100px;
+  --amar-container-px: 20px;
+  --amar-container-max: 1200px;
+
+  /* Transisi */
+  --amar-transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --amar-transition-fast: 0.2s ease;
+}
+
+/* --------------------------------------------------------------------------
+   2. CSS RESET & BASE
+   -------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--amar-font-body);
+  color: var(--amar-text-primary);
+  background-color: var(--amar-bg-main);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--amar-transition-fast);
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  font-family: var(--amar-font-body);
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: inherit;
+}
+
+input, select, textarea {
+  font-family: var(--amar-font-body);
+  font-size: 1rem;
+}
+
+/* --------------------------------------------------------------------------
+   3. TIPOGRAFI
+   -------------------------------------------------------------------------- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--amar-font-heading);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--amar-text-primary);
+}
+
+h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+h2 { font-size: clamp(1.6rem, 4vw, 2.4rem); }
+h3 { font-size: clamp(1.2rem, 3vw, 1.6rem); }
+h4 { font-size: clamp(1rem, 2.5vw, 1.25rem); }
+
+p {
+  line-height: 1.7;
+  color: var(--amar-text-secondary);
+}
+
+/* Eyebrow / Label Text */
+.amar_eyebrow {
+  font-family: var(--amar-font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--amar-accent);
+  margin-bottom: 12px;
+  display: inline-block;
+}
+
+/* Section Title */
+.amar_section_title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.amar_section_title h2 {
+  margin-bottom: 16px;
+}
+
+.amar_section_title p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* --------------------------------------------------------------------------
+   4. LAYOUT UTILITIES
+   -------------------------------------------------------------------------- */
+.amar_container {
+  width: 100%;
+  max-width: var(--amar-container-max);
+  margin: 0 auto;
+  padding: 0 var(--amar-container-px);
+}
+
+.amar_section {
+  padding: var(--amar-section-py) 0;
+}
+
+.amar_section_alt {
+  background-color: var(--amar-bg-alt);
+}
+
+.amar_grid_2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.amar_grid_3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.amar_grid_4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.amar_grid_2 > *,
+.amar_grid_3 > *,
+.amar_grid_4 > *,
+.amar_hero_grid > * {
+  min-width: 0;
+}
+
+.amar_flex_center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --------------------------------------------------------------------------
+   5. TOMBOL / BUTTONS
+   -------------------------------------------------------------------------- */
+.amar_btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 32px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: var(--amar-radius-sm);
+  transition: all var(--amar-transition);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.amar_btn_primary {
+  background-color: var(--amar-accent);
+  color: #FFFFFF;
+}
+
+.amar_btn_primary:hover {
+  background-color: var(--amar-accent-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(166, 117, 91, 0.3);
+}
+
+.amar_btn_secondary {
+  background-color: transparent;
+  color: var(--amar-text-primary);
+  border: 1.5px solid var(--amar-border);
+}
+
+.amar_btn_secondary:hover {
+  border-color: var(--amar-accent);
+  color: var(--amar-accent);
+  transform: translateY(-2px);
+}
+
+.amar_btn_sm {
+  padding: 10px 22px;
+  font-size: 0.85rem;
+}
+
+.amar_btn_group {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* --------------------------------------------------------------------------
+   6. HEADER & NAVIGASI
+   -------------------------------------------------------------------------- */
+#amar_header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 16px 0;
+  transition: all var(--amar-transition);
+  background-color: rgba(250, 248, 245, 0.6);
+}
+
+#amar_header.amar_header_scrolled {
+  padding: 10px 0;
+  background-color: rgba(250, 248, 245, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 1px 20px rgba(38, 34, 31, 0.06);
+}
+
+.amar_header_inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.amar_logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--amar-font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--amar-text-primary);
+  z-index: 1001;
+}
+
+.amar_logo .amar_icon {
+  width: 36px;
+  height: 36px;
+  fill: var(--amar-accent);
+}
+
+/* Nav Links */
+.amar_nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.amar_nav_link {
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--amar-text-secondary);
+  border-radius: var(--amar-radius-sm);
+  transition: all var(--amar-transition-fast);
+  position: relative;
+}
+
+.amar_nav_link:hover,
+.amar_nav_link.amar_nav_active {
+  color: var(--amar-accent);
+}
+
+.amar_nav_link.amar_nav_active::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 2px;
+  background-color: var(--amar-accent);
+  border-radius: 2px;
+}
+
+/* CTA Nav Button */
+.amar_nav_cta {
+  margin-left: 12px;
+}
+
+/* Hamburger */
+.amar_hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px;
+  z-index: 1001;
+  cursor: pointer;
+}
+
+.amar_hamburger_line {
+  width: 24px;
+  height: 2px;
+  background-color: var(--amar-text-primary);
+  border-radius: 2px;
+  transition: all var(--amar-transition-fast);
+}
+
+.amar_hamburger.amar_is_active .amar_hamburger_line:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.amar_hamburger.amar_is_active .amar_hamburger_line:nth-child(2) {
+  opacity: 0;
+}
+
+.amar_hamburger.amar_is_active .amar_hamburger_line:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Mobile Nav Overlay */
+.amar_mobile_nav {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(250, 248, 245, 0.98);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transition: all var(--amar-transition);
+}
+
+.amar_mobile_nav.amar_is_active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.amar_mobile_nav .amar_nav_link {
+  font-size: 1.15rem;
+  padding: 12px 24px;
+}
+
+/* --------------------------------------------------------------------------
+   7. HERO SECTION
+   -------------------------------------------------------------------------- */
+.amar_hero {
+  padding: 160px 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.amar_hero_grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.amar_hero_content {
+  position: relative;
+  z-index: 2;
+}
+
+.amar_hero_content h1 {
+  margin-bottom: 20px;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+}
+
+.amar_hero_subtitle {
+  font-size: 1.1rem;
+  color: var(--amar-text-secondary);
+  margin-bottom: 36px;
+  max-width: 500px;
+  line-height: 1.8;
+}
+
+.amar_hero_stats {
+  display: flex;
+  gap: 32px;
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid var(--amar-border);
+}
+
+.amar_hero_stat_item {
+  text-align: left;
+}
+
+.amar_hero_stat_number {
+  font-family: var(--amar-font-heading);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--amar-accent);
+  display: block;
+}
+
+.amar_hero_stat_label {
+  font-size: 0.8rem;
+  color: var(--amar-text-secondary);
+  margin-top: 4px;
+}
+
+/* Hero Image Area */
+.amar_hero_visual {
+  position: relative;
+}
+
+.amar_hero_img_wrapper {
+  position: relative;
+  border-radius: var(--amar-radius-lg);
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  box-shadow: var(--amar-shadow-lg);
+}
+
+.amar_hero_img_wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.amar_hero_badge {
+  position: absolute;
+  bottom: 24px;
+  left: -20px;
+  background-color: var(--amar-surface);
+  padding: 14px 20px;
+  border-radius: var(--amar-radius-md);
+  box-shadow: var(--amar-shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.amar_hero_badge .amar_badge_dot {
+  width: 10px;
+  height: 10px;
+  background-color: var(--amar-sage);
+  border-radius: 50%;
+  animation: amar_pulse 2s infinite;
+}
+
+@keyframes amar_pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.3); }
+}
+
+/* Page Header (Halaman selain Home) */
+.amar_page_header {
+  padding: 140px 0 60px;
+  text-align: center;
+  background-color: var(--amar-bg-alt);
+  position: relative;
+}
+
+.amar_page_header h1 {
+  margin-bottom: 16px;
+}
+
+.amar_page_header p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* Breadcrumb */
+.amar_breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 0.85rem;
+  color: var(--amar-text-secondary);
+}
+
+.amar_breadcrumb a {
+  color: var(--amar-accent);
+}
+
+.amar_breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.amar_breadcrumb_sep {
+  opacity: 0.5;
+}
+
+/* --------------------------------------------------------------------------
+   8. KARTU / CARDS
+   -------------------------------------------------------------------------- */
+.amar_card {
+  background-color: var(--amar-surface);
+  border: 1px solid var(--amar-border);
+  border-radius: var(--amar-radius-md);
+  padding: 32px;
+  transition: all var(--amar-transition);
+}
+
+.amar_card:hover {
+  transform: translateY(-4px);
+  border-color: var(--amar-accent);
+  box-shadow: var(--amar-shadow-md);
+}
+
+.amar_card_img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: var(--amar-radius-sm);
+  margin-bottom: 20px;
+  background-color: #EAE3DA;
+}
+
+.amar_card_icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background-color: var(--amar-bg-alt);
+  margin-bottom: 20px;
+}
+
+.amar_card_icon .amar_icon {
+  width: 24px;
+  height: 24px;
+  stroke: var(--amar-accent);
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.amar_card h3 {
+  margin-bottom: 10px;
+}
+
+.amar_card h4 {
+  margin-bottom: 8px;
+}
+
+.amar_card p {
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+/* Price Card */
+.amar_price_card {
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.amar_price_card.amar_price_featured {
+  border-color: var(--amar-accent);
+  box-shadow: var(--amar-shadow-md);
+}
+
+.amar_price_card.amar_price_featured::before {
+  content: 'Populer';
+  position: absolute;
+  top: 16px;
+  right: -32px;
+  background-color: var(--amar-accent);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 40px;
+  transform: rotate(45deg);
+  letter-spacing: 0.05em;
+}
+
+.amar_price_amount {
+  font-family: var(--amar-font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--amar-accent);
+  margin: 16px 0 8px;
+}
+
+.amar_price_unit {
+  font-family: var(--amar-font-body);
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--amar-text-secondary);
+}
+
+.amar_price_features {
+  text-align: left;
+  margin: 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.amar_price_feature_item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--amar-text-secondary);
+}
+
+.amar_price_feature_item .amar_icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  stroke: var(--amar-sage);
+  fill: none;
+  stroke-width: 2;
+}
+
+/* Team Card */
+.amar_team_card {
+  text-align: center;
+}
+
+.amar_team_card .amar_card_img {
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 20px;
+}
+
+.amar_team_role {
+  font-size: 0.85rem;
+  color: var(--amar-accent);
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   9. TABEL RESPONSIF
+   -------------------------------------------------------------------------- */
+.amar_table_wrapper {
+  overflow-x: auto;
+  border-radius: var(--amar-radius-md);
+  border: 1px solid var(--amar-border);
+}
+
+.amar_table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background-color: var(--amar-surface);
+}
+
+.amar_table thead {
+  background-color: var(--amar-bg-alt);
+}
+
+.amar_table th {
+  padding: 16px 20px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  color: var(--amar-text-primary);
+  border-bottom: 1px solid var(--amar-border);
+}
+
+.amar_table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--amar-border);
+  color: var(--amar-text-secondary);
+  vertical-align: middle;
+}
+
+.amar_table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.amar_table tbody tr:hover {
+  background-color: var(--amar-bg-alt);
+}
+
+.amar_table .amar_icon_check {
+  width: 18px;
+  height: 18px;
+  stroke: var(--amar-sage);
+  fill: none;
+  stroke-width: 2.5;
+}
+
+.amar_table .amar_icon_x {
+  width: 18px;
+  height: 18px;
+  stroke: #C4A898;
+  fill: none;
+  stroke-width: 2;
+  opacity: 0.5;
+}
+
+/* --------------------------------------------------------------------------
+   10. FORM STYLES
+   -------------------------------------------------------------------------- */
+.amar_form_group {
+  margin-bottom: 20px;
+}
+
+.amar_form_label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--amar-text-primary);
+  margin-bottom: 8px;
+}
+
+.amar_form_required {
+  color: var(--amar-accent);
+  margin-left: 2px;
+}
+
+.amar_form_input,
+.amar_form_select,
+.amar_form_textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid var(--amar-border);
+  border-radius: var(--amar-radius-sm);
+  background-color: var(--amar-surface);
+  color: var(--amar-text-primary);
+  font-size: 0.95rem;
+  transition: border-color var(--amar-transition-fast), box-shadow var(--amar-transition-fast);
+  outline: none;
+}
+
+.amar_form_input:focus,
+.amar_form_select:focus,
+.amar_form_textarea:focus {
+  border-color: var(--amar-accent);
+  box-shadow: 0 0 0 3px rgba(166, 117, 91, 0.1);
+}
+
+.amar_form_input.amar_input_error,
+.amar_form_select.amar_input_error,
+.amar_form_textarea.amar_input_error {
+  border-color: #D9534F;
+  box-shadow: 0 0 0 3px rgba(217, 83, 79, 0.08);
+}
+
+.amar_form_error_msg {
+  display: none;
+  font-size: 0.8rem;
+  color: #D9534F;
+  margin-top: 6px;
+}
+
+.amar_form_error_msg.amar_is_visible {
+  display: block;
+}
+
+.amar_form_textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.amar_form_row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.amar_form_checkbox_group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.amar_form_checkbox_label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--amar-text-secondary);
+  cursor: pointer;
+}
+
+.amar_form_checkbox_label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--amar-accent);
+  cursor: pointer;
+}
+
+.amar_char_counter {
+  font-size: 0.8rem;
+  color: var(--amar-text-secondary);
+  text-align: right;
+  margin-top: 4px;
+}
+
+/* Hidden conditional fields */
+.amar_conditional_field {
+  display: none;
+}
+
+.amar_conditional_field.amar_is_visible {
+  display: block;
+  animation: amar_fadeIn 0.3s ease;
+}
+
+/* --------------------------------------------------------------------------
+   11. FILTER BUTTONS
+   -------------------------------------------------------------------------- */
+.amar_filter_bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.amar_filter_btn {
+  padding: 10px 24px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--amar-text-secondary);
+  background-color: var(--amar-surface);
+  border: 1px solid var(--amar-border);
+  border-radius: 100px;
+  transition: all var(--amar-transition-fast);
+  cursor: pointer;
+}
+
+.amar_filter_btn:hover {
+  border-color: var(--amar-accent);
+  color: var(--amar-accent);
+}
+
+.amar_filter_btn.amar_is_active {
+  background-color: var(--amar-accent);
+  color: #FFFFFF;
+  border-color: var(--amar-accent);
+}
+
+/* --------------------------------------------------------------------------
+   12. GALERI & LIGHTBOX
+   -------------------------------------------------------------------------- */
+.amar_gallery_grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.amar_gallery_item {
+  position: relative;
+  border-radius: var(--amar-radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 1/1;
+  background-color: #EAE3DA;
+}
+
+.amar_gallery_item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--amar-transition);
+}
+
+.amar_gallery_item:hover img {
+  transform: scale(1.05);
+}
+
+.amar_gallery_overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(38, 34, 31, 0.7) 0%, transparent 60%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  opacity: 0;
+  transition: opacity var(--amar-transition);
+}
+
+.amar_gallery_item:hover .amar_gallery_overlay {
+  opacity: 1;
+}
+
+.amar_gallery_overlay_title {
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.amar_gallery_overlay_cat {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+/* Lightbox Modal */
+#amar_lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background-color: rgba(38, 34, 31, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all var(--amar-transition);
+}
+
+#amar_lightbox.amar_is_active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.amar_lightbox_content {
+  position: relative;
+  max-width: 85vw;
+  max-height: 85vh;
+}
+
+.amar_lightbox_content img {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: var(--amar-radius-sm);
+}
+
+.amar_lightbox_caption {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  margin-top: 16px;
+}
+
+.amar_lightbox_close,
+.amar_lightbox_prev,
+.amar_lightbox_next {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #fff;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background var(--amar-transition-fast);
+}
+
+.amar_lightbox_close:hover,
+.amar_lightbox_prev:hover,
+.amar_lightbox_next:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.amar_lightbox_close {
+  top: 20px;
+  right: 20px;
+  position: fixed;
+}
+
+.amar_lightbox_prev {
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  position: fixed;
+}
+
+.amar_lightbox_next {
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  position: fixed;
+}
+
+/* --------------------------------------------------------------------------
+   13. MODAL GENERIK
+   -------------------------------------------------------------------------- */
+.amar_modal_overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  background-color: rgba(38, 34, 31, 0.6);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all var(--amar-transition);
+}
+
+.amar_modal_overlay.amar_is_active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.amar_modal {
+  background-color: var(--amar-surface);
+  border-radius: var(--amar-radius-lg);
+  padding: 40px;
+  max-width: 650px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: var(--amar-shadow-lg);
+  transform: translateY(20px);
+  transition: transform var(--amar-transition);
+}
+
+.amar_modal_overlay.amar_is_active .amar_modal {
+  transform: translateY(0);
+}
+
+.amar_modal_close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--amar-bg-alt);
+  border: none;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--amar-text-secondary);
+  transition: all var(--amar-transition-fast);
+}
+
+.amar_modal_close:hover {
+  background-color: var(--amar-border);
+  color: var(--amar-text-primary);
+}
+
+.amar_modal h3 {
+  margin-bottom: 20px;
+  padding-right: 40px;
+}
+
+/* Article Modal (Care Guide) */
+.amar_article_modal_body h4 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-family: var(--amar-font-body);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.amar_article_modal_body p {
+  margin-bottom: 14px;
+}
+
+.amar_article_modal_body ul {
+  margin: 12px 0;
+  padding-left: 20px;
+}
+
+.amar_article_modal_body ul li {
+  position: relative;
+  padding-left: 16px;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: var(--amar-text-secondary);
+  line-height: 1.6;
+}
+
+.amar_article_modal_body ul li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  background-color: var(--amar-accent);
+  border-radius: 50%;
+}
+
+/* Booking Confirmation Modal */
+.amar_booking_summary {
+  margin: 20px 0;
+}
+
+.amar_booking_summary_row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--amar-border);
+  font-size: 0.9rem;
+}
+
+.amar_booking_summary_row:last-child {
+  border-bottom: none;
+}
+
+.amar_booking_summary_label {
+  color: var(--amar-text-secondary);
+  flex-shrink: 0;
+}
+
+.amar_booking_summary_value {
+  font-weight: 600;
+  color: var(--amar-text-primary);
+  text-align: right;
+  word-break: break-word;
+}
+
+.amar_booking_code {
+  font-family: var(--amar-font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--amar-accent);
+  text-align: center;
+  padding: 20px;
+  background-color: var(--amar-bg-alt);
+  border-radius: var(--amar-radius-sm);
+  margin-bottom: 20px;
+  letter-spacing: 0.05em;
+}
+
+/* --------------------------------------------------------------------------
+   14. FAQ / ACCORDION
+   -------------------------------------------------------------------------- */
+.amar_accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.amar_accordion_item {
+  border: 1px solid var(--amar-border);
+  border-radius: var(--amar-radius-sm);
+  overflow: hidden;
+  background-color: var(--amar-surface);
+  transition: border-color var(--amar-transition-fast);
+}
+
+.amar_accordion_item.amar_is_active {
+  border-color: var(--amar-accent);
+}
+
+.amar_accordion_trigger {
+  width: 100%;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--amar-text-primary);
+  cursor: pointer;
+  text-align: left;
+  background: none;
+  border: none;
+}
+
+.amar_accordion_trigger .amar_icon {
+  width: 20px;
+  height: 20px;
+  stroke: var(--amar-text-secondary);
+  fill: none;
+  stroke-width: 2;
+  flex-shrink: 0;
+  transition: transform var(--amar-transition-fast);
+}
+
+.amar_accordion_item.amar_is_active .amar_accordion_trigger .amar_icon {
+  transform: rotate(180deg);
+}
+
+.amar_accordion_content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.amar_accordion_content_inner {
+  padding: 0 24px 20px;
+  font-size: 0.9rem;
+  color: var(--amar-text-secondary);
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   15. TESTIMONI
+   -------------------------------------------------------------------------- */
+.amar_testimonial_card {
+  padding: 32px;
+}
+
+.amar_testimonial_stars {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.amar_testimonial_stars .amar_icon {
+  width: 18px;
+  height: 18px;
+  fill: var(--amar-accent);
+}
+
+.amar_testimonial_text {
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--amar-text-secondary);
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.amar_testimonial_author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.amar_testimonial_avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--amar-bg-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--amar-accent);
+}
+
+.amar_testimonial_name {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--amar-text-primary);
+}
+
+.amar_testimonial_meta {
+  font-size: 0.8rem;
+  color: var(--amar-text-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   16. CTA BANNER
+   -------------------------------------------------------------------------- */
+.amar_cta_banner {
+  background-color: var(--amar-accent);
+  border-radius: var(--amar-radius-lg);
+  padding: 60px;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.amar_cta_banner h2 {
+  color: #FFFFFF;
+  margin-bottom: 16px;
+}
+
+.amar_cta_banner p {
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 500px;
+  margin: 0 auto 32px;
+  font-size: 1.05rem;
+}
+
+.amar_cta_banner .amar_btn {
+  background-color: #FFFFFF;
+  color: var(--amar-accent);
+}
+
+.amar_cta_banner .amar_btn:hover {
+  background-color: var(--amar-bg-main);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* --------------------------------------------------------------------------
+   17. KALKULATOR & TOOL INTERAKTIF
+   -------------------------------------------------------------------------- */
+.amar_calculator_card {
+  background-color: var(--amar-surface);
+  border: 1px solid var(--amar-border);
+  border-radius: var(--amar-radius-lg);
+  padding: 40px;
+  box-shadow: var(--amar-shadow-soft);
+}
+
+.amar_calculator_result {
+  background-color: var(--amar-bg-alt);
+  border-radius: var(--amar-radius-md);
+  padding: 30px;
+  margin-top: 24px;
+  text-align: center;
+}
+
+.amar_calculator_result_total {
+  font-family: var(--amar-font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--amar-accent);
+}
+
+.amar_result_detail {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.amar_result_detail_row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: var(--amar-text-secondary);
+  padding: 6px 0;
+}
+
+.amar_result_detail_row span:last-child {
+  font-weight: 600;
+  color: var(--amar-text-primary);
+}
+
+.amar_discount_badge {
+  display: inline-block;
+  background-color: var(--amar-sage);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 100px;
+  margin-top: 10px;
+}
+
+/* Cat Age Calculator */
+.amar_age_result_visual {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.amar_age_circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: var(--amar-accent);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.amar_age_circle_number {
+  font-family: var(--amar-font-heading);
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.amar_age_circle_label {
+  font-size: 0.7rem;
+  opacity: 0.85;
+  margin-top: 2px;
+}
+
+.amar_age_info h4 {
+  color: var(--amar-text-primary);
+  margin-bottom: 6px;
+}
+
+.amar_age_info p {
+  font-size: 0.9rem;
+}
+
+/* Stage Badge */
+.amar_stage_badge {
+  display: inline-block;
+  padding: 4px 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: 100px;
+  background-color: var(--amar-bg-alt);
+  color: var(--amar-accent);
+  border: 1px solid var(--amar-border);
+  margin-bottom: 10px;
+}
+
+/* --------------------------------------------------------------------------
+   18. KONTAK / MAP
+   -------------------------------------------------------------------------- */
+.amar_contact_info_item {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.amar_contact_info_icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: var(--amar-bg-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.amar_contact_info_icon .amar_icon {
+  width: 20px;
+  height: 20px;
+  stroke: var(--amar-accent);
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.amar_contact_info_text h4 {
+  font-family: var(--amar-font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.amar_contact_info_text p {
+  font-size: 0.9rem;
+}
+
+.amar_map_wrapper {
+  border-radius: var(--amar-radius-md);
+  overflow: hidden;
+  border: 1px solid var(--amar-border);
+  margin-top: 40px;
+}
+
+.amar_map_wrapper iframe {
+  width: 100%;
+  height: 350px;
+  border: none;
+  display: block;
+}
+
+.amar_social_links {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.amar_social_link {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: var(--amar-bg-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--amar-transition-fast);
+}
+
+.amar_social_link:hover {
+  background-color: var(--amar-accent);
+}
+
+.amar_social_link .amar_icon {
+  width: 18px;
+  height: 18px;
+  stroke: var(--amar-text-secondary);
+  fill: none;
+  stroke-width: 1.5;
+  transition: stroke var(--amar-transition-fast);
+}
+
+.amar_social_link:hover .amar_icon {
+  stroke: #FFFFFF;
+}
+
+/* Success Notification */
+.amar_success_card {
+  text-align: center;
+  padding: 40px;
+  display: none;
+}
+
+.amar_success_card.amar_is_visible {
+  display: block;
+  animation: amar_fadeIn 0.4s ease;
+}
+
+.amar_success_icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  background-color: var(--amar-sage);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.amar_success_icon .amar_icon {
+  width: 32px;
+  height: 32px;
+  stroke: #fff;
+  fill: none;
+  stroke-width: 2;
+}
+
+/* --------------------------------------------------------------------------
+   19. FOOTER
+   -------------------------------------------------------------------------- */
+#amar_footer {
+  background-color: var(--amar-text-primary);
+  color: rgba(255, 255, 255, 0.7);
+  padding: 80px 0 0;
+}
+
+.amar_footer_grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 60px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.amar_footer_brand {
+  max-width: 300px;
+}
+
+.amar_footer_brand .amar_logo {
+  color: #FFFFFF;
+  margin-bottom: 16px;
+}
+
+.amar_footer_brand .amar_logo .amar_icon {
+  fill: var(--amar-accent);
+}
+
+.amar_footer_brand p {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.7;
+}
+
+.amar_footer_heading {
+  font-family: var(--amar-font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 20px;
+}
+
+.amar_footer_links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.amar_footer_links a {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+  transition: color var(--amar-transition-fast);
+}
+
+.amar_footer_links a:hover {
+  color: var(--amar-accent);
+}
+
+.amar_footer_bottom {
+  padding: 24px 0;
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* --------------------------------------------------------------------------
+   20. BACK TO TOP BUTTON
+   -------------------------------------------------------------------------- */
+#amar_back_to_top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--amar-accent);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 900;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all var(--amar-transition);
+  box-shadow: 0 4px 15px rgba(166, 117, 91, 0.3);
+  border: none;
+}
+
+#amar_back_to_top.amar_is_visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+#amar_back_to_top:hover {
+  background-color: var(--amar-accent-dark);
+  transform: translateY(-3px);
+}
+
+#amar_back_to_top .amar_icon {
+  width: 22px;
+  height: 22px;
+  fill: #fff;
+}
+
+/* --------------------------------------------------------------------------
+   21. SCROLL ANIMATIONS
+   -------------------------------------------------------------------------- */
+.amar_fade_up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.amar_fade_up.amar_visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered children */
+.amar_fade_up:nth-child(2) { transition-delay: 0.1s; }
+.amar_fade_up:nth-child(3) { transition-delay: 0.2s; }
+.amar_fade_up:nth-child(4) { transition-delay: 0.3s; }
+
+/* --------------------------------------------------------------------------
+   22. KEYFRAMES
+   -------------------------------------------------------------------------- */
+@keyframes amar_fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes amar_spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* --------------------------------------------------------------------------
+   23. UTILITY CLASSES
+   -------------------------------------------------------------------------- */
+.amar_text_center { text-align: center; }
+.amar_text_accent { color: var(--amar-accent); }
+.amar_mt_sm { margin-top: 16px; }
+.amar_mt_md { margin-top: 32px; }
+.amar_mt_lg { margin-top: 48px; }
+.amar_mb_sm { margin-bottom: 16px; }
+.amar_mb_md { margin-bottom: 32px; }
+.amar_mb_lg { margin-bottom: 48px; }
+.amar_hidden { display: none !important; }
+
+/* Grooming Process Steps */
+.amar_process_steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.amar_grooming_process_col .amar_process_steps {
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 0;
+}
+
+.amar_process_step {
+  text-align: center;
+  position: relative;
+}
+
+.amar_process_step_num {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--amar-accent);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 0 auto 16px;
+}
+
+.amar_process_step h4 {
+  font-family: var(--amar-font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.amar_process_step p {
+  font-size: 0.85rem;
+}
+
+/* Protocol Steps */
+.amar_protocol_grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.amar_protocol_item {
+  display: flex;
+  gap: 16px;
+  padding: 24px;
+  background-color: var(--amar-surface);
+  border-radius: var(--amar-radius-md);
+  border: 1px solid var(--amar-border);
+}
+
+.amar_protocol_num {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--amar-sage);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+/* Medical Services Grid */
+.amar_service_grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Schedule Table specifics */
+.amar_schedule_table th:first-child,
+.amar_schedule_table td:first-child {
+  font-weight: 600;
+  color: var(--amar-text-primary);
+}
+
+/* Add-on list */
+.amar_addon_list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.amar_addon_item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background-color: var(--amar-surface);
+  border: 1px solid var(--amar-border);
+  border-radius: var(--amar-radius-sm);
+}
+
+.amar_addon_name {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.amar_addon_price {
+  color: var(--amar-accent);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Terms Section */
+.amar_terms_list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.amar_terms_item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--amar-text-secondary);
+}
+
+.amar_terms_item .amar_icon {
+  width: 18px;
+  height: 18px;
+  stroke: var(--amar-sage);
+  fill: none;
+  stroke-width: 2;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* Care Guide Cards */
+.amar_guide_card {
+  display: flex;
+  flex-direction: column;
+}
+
+.amar_guide_card_tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--amar-sage);
+  background-color: rgba(122, 142, 128, 0.1);
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 14px;
+  align-self: flex-start;
+}
+
+/* Range Slider */
+.amar_range_slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: var(--amar-border);
+  border-radius: 3px;
+  outline: none;
+}
+
+.amar_range_slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  background-color: var(--amar-accent);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(166, 117, 91, 0.3);
+}
+
+.amar_range_slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  background-color: var(--amar-accent);
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 6px rgba(166, 117, 91, 0.3);
+}
+
+.amar_range_value {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--amar-accent);
+  margin-top: 8px;
+}
+
+/* Gallery filter item visibility */
+.amar_gallery_item.amar_filter_hidden {
+  display: none;
+}
+
+/* Care Guide filter hidden */
+.amar_guide_card_wrapper.amar_filter_hidden {
+  display: none;
+}
+
+/* Grooming card filter hidden */
+.amar_grooming_card_wrapper.amar_filter_hidden {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   24. PRINT STYLES (Booking Confirmation)
+   -------------------------------------------------------------------------- */
+@media print {
+  body * { visibility: hidden; }
+  .amar_modal, .amar_modal * { visibility: visible; }
+  .amar_modal {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    max-width: 100%;
+    box-shadow: none;
+    padding: 20px;
+  }
+  .amar_modal_close,
+  .amar_btn { display: none !important; }
+  #amar_header, #amar_footer, #amar_back_to_top { display: none !important; }
+}
+
+/* --------------------------------------------------------------------------
+   25. MEDIA QUERIES — RESPONSIVE DESIGN
+   -------------------------------------------------------------------------- */
+
+/* Tablet (768px – 1199px) */
+@media (max-width: 1199px) {
+  :root {
+    --amar-section-py: 80px;
+  }
+
+  .amar_grid_4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .amar_hero_grid {
+    gap: 40px;
+  }
+
+  .amar_hero_stats {
+    gap: 24px;
+  }
+
+  .amar_footer_grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+
+  .amar_process_steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .amar_service_grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .amar_cta_banner {
+    padding: 48px 32px;
+  }
+}
+
+/* Mobile (< 768px) */
+@media (max-width: 767px) {
+  :root {
+    --amar-section-py: 60px;
+    --amar-container-px: 16px;
+  }
+
+  /* Header Mobile */
+  .amar_nav {
+    display: none;
+  }
+
+  .amar_nav_cta_desktop {
+    display: none;
+  }
+
+  .amar_hamburger {
+    display: flex;
+  }
+
+  .amar_mobile_nav {
+    display: flex;
+  }
+
+  /* Hero Mobile */
+  .amar_hero {
+    padding: 120px 0 60px;
+  }
+
+  .amar_hero_grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .amar_hero_visual {
+    order: -1;
+  }
+
+  .amar_hero_img_wrapper {
+    aspect-ratio: 4/3;
+  }
+
+  .amar_hero_badge {
+    left: 10px;
+    bottom: 16px;
+  }
+
+  .amar_hero_stats {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* Grids Mobile */
+  .amar_grid_2,
+  .amar_grid_3,
+  .amar_grid_4 {
+    grid-template-columns: 1fr;
+  }
+
+  .amar_form_row {
+    grid-template-columns: 1fr;
+  }
+
+  .amar_service_grid {
+    grid-template-columns: 1fr;
+  }
+
+  .amar_gallery_grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .amar_process_steps {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .amar_protocol_grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Footer Mobile */
+  .amar_footer_grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  /* Cards Mobile */
+  .amar_card {
+    padding: 24px;
+  }
+
+  .amar_calculator_card {
+    padding: 24px;
+  }
+
+  .amar_cta_banner {
+    padding: 40px 24px;
+    border-radius: var(--amar-radius-md);
+  }
+
+  .amar_modal {
+    padding: 24px;
+    border-radius: var(--amar-radius-md);
+    max-height: 90vh;
+  }
+
+  /* Section Title */
+  .amar_section_title {
+    margin-bottom: 40px;
+  }
+
+  /* Page Header */
+  .amar_page_header {
+    padding: 120px 0 40px;
+  }
+
+  /* Back to top */
+  #amar_back_to_top {
+    bottom: 20px;
+    right: 20px;
+    width: 44px;
+    height: 44px;
+  }
+
+  /* Lightbox */
+  .amar_lightbox_prev,
+  .amar_lightbox_next {
+    width: 40px;
+    height: 40px;
+  }
+
+  .amar_lightbox_prev { left: 10px; }
+  .amar_lightbox_next { right: 10px; }
+
+  /* Table overflow */
+  .amar_table_wrapper {
+    font-size: 0.85rem;
+  }
+
+  /* Age calculator visual */
+  .amar_age_result_visual {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Filter bar scroll */
+  .amar_filter_bar {
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .amar_filter_btn {
+    flex-shrink: 0;
+  }
+}
+
+/* Small Mobile (< 400px) */
+@media (max-width: 400px) {
+  .amar_gallery_grid {
+    grid-template-columns: 1fr;
+  }
+
+  .amar_hero_content h1 {
+    font-size: 1.8rem;
+  }
+
+  .amar_btn_group {
+    flex-direction: column;
+  }
+
+  .amar_btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .amar_process_steps,
+  .amar_grooming_process_col .amar_process_steps {
+    grid-template-columns: 1fr;
+  }
+}

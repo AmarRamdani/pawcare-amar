@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reservasi online PawCare Tasikmalaya untuk layanan Grooming, Cat Hotel, dan Klinik Kucing. Gentle Care, Serene Stay for Your Beloved Cats.">
+  <meta name="author" content="Amar Ramdani">
+  <title>Reservasi Online — PawCare | Cat Clinic, Grooming &amp; Hotel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header id="amar_header">
+    <div class="amar_container amar_header_inner">
+      <a href="index.html" class="amar_logo">
+        <svg class="amar_icon" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><path d="M6 28V14l4-8 3 5h10l3-5 4 8v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="14" cy="21" r="2"/><circle cx="22" cy="21" r="2"/><path d="M15 27c1.5 1.5 4.5 1.5 6 0" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
+        PawCare
+      </a>
+      <nav class="amar_nav">
+        <a href="index.html" class="amar_nav_link">Beranda</a>
+        <a href="about.html" class="amar_nav_link">Tentang</a>
+        <a href="grooming.html" class="amar_nav_link">Grooming</a>
+        <a href="hotel.html" class="amar_nav_link">Cat Hotel</a>
+        <a href="clinic.html" class="amar_nav_link">Klinik</a>
+        <a href="gallery.html" class="amar_nav_link">Galeri</a>
+        <a href="care-guide.html" class="amar_nav_link">Panduan</a>
+        <a href="contact.html" class="amar_nav_link">Kontak</a>
+        <a href="booking.html" class="amar_btn amar_btn_primary amar_btn_sm amar_nav_cta amar_nav_cta_desktop">Reservasi</a>
+      </nav>
+      <button id="amar_hamburger" class="amar_hamburger" aria-label="Menu">
+        <span class="amar_hamburger_line"></span>
+        <span class="amar_hamburger_line"></span>
+        <span class="amar_hamburger_line"></span>
+      </button>
+    </div>
+  </header>
+  <!-- Mobile Nav Overlay -->
+  <div id="amar_mobile_nav" class="amar_mobile_nav">
+    <a href="index.html" class="amar_nav_link">Beranda</a>
+    <a href="about.html" class="amar_nav_link">Tentang</a>
+    <a href="grooming.html" class="amar_nav_link">Grooming</a>
+    <a href="hotel.html" class="amar_nav_link">Cat Hotel</a>
+    <a href="clinic.html" class="amar_nav_link">Klinik</a>
+    <a href="gallery.html" class="amar_nav_link">Galeri</a>
+    <a href="care-guide.html" class="amar_nav_link">Panduan</a>
+    <a href="contact.html" class="amar_nav_link">Kontak</a>
+    <a href="booking.html" class="amar_btn amar_btn_primary">Reservasi</a>
+  </div>
+
+  <!-- ========== PAGE HEADER ========== -->
+  <section class="amar_page_header">
+    <div class="amar_container amar_fade_up">
+      <nav class="amar_breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span class="amar_breadcrumb_sep">/</span>
+        <span>Reservasi</span>
+      </nav>
+      <span class="amar_eyebrow">Gentle Care, Serene Stay</span>
+      <h1>Reservasi Online</h1>
+      <p>Isi formulir di bawah untuk membuat janji temu. Tim kami akan mengonfirmasi melalui WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- ========== BOOKING FORM & INFO SECTION ========== -->
+  <section class="amar_section">
+    <div class="amar_container">
+      <div class="amar_grid_2" style="align-items:start;">
+
+        <!-- Kolom Kiri: Formulir Reservasi -->
+        <div class="amar_card amar_fade_up">
+          <span class="amar_eyebrow">Formulir Janji Temu</span>
+          <h2 class="amar_mb_sm">Detail Reservasi Kucing</h2>
+          <p class="amar_mb_md">Lengkapi data pemilik, profil anabul, dan layanan yang diinginkan agar kami dapat menyiapkan ruangan serta tim terbaik.</p>
+
+          <form id="amar_booking_form" novalidate>
+
+            <!-- Baris 1: Nama Pemilik & WhatsApp -->
+            <div class="amar_form_row">
+              <div class="amar_form_group">
+                <label for="amar_owner_name" class="amar_form_label">Nama Pemilik <span class="amar_form_required">*</span></label>
+                <input type="text" id="amar_owner_name" name="owner_name" class="amar_form_input" placeholder="Nama lengkap Anda" required>
+                <span class="amar_form_error_msg"></span>
+              </div>
+              <div class="amar_form_group">
+                <label for="amar_whatsapp" class="amar_form_label">Nomor WhatsApp <span class="amar_form_required">*</span></label>
+                <input type="tel" id="amar_whatsapp" name="whatsapp" class="amar_form_input" placeholder="0812xxxxxxxx" required>
+                <span class="amar_form_error_msg"></span>
+              </div>
+            </div>
+
+            <!-- Baris 2: Email & Nama Kucing -->
+            <div class="amar_form_row">
+              <div class="amar_form_group">
+                <label for="amar_email" class="amar_form_label">Email <span class="amar_form_required">*</span></label>
+                <input type="email" id="amar_email" name="email" class="amar_form_input" placeholder="nama@email.com" required>
+                <span class="amar_form_error_msg"></span>
+              </div>
+              <div class="amar_form_group">
+                <label for="amar_cat_name" class="amar_form_label">Nama Kucing <span class="amar_form_required">*</span></label>
+                <input type="text" id="amar_cat_name" name="cat_name" class="amar_form_input" placeholder="Contoh: Mochi" required>
+                <span class="amar_form_error_msg"></span>
+              </div>
+            </div>
+
+            <!-- Baris 3: Ras / Jenis & Usia Kucing -->
+            <div class="amar_form_row">
+              <div class="amar_form_group">
+                <label for="amar_cat_breed" class="amar_form_label">Ras / Jenis Kucing</label>
+                <input type="text" id="amar_cat_breed" name="cat_breed" class="amar_form_input" placeholder="Contoh: Persia, Domestic, Maine Coon">
+                <span class="amar_form_error_msg"></span>
+              </div>
+              <div class="amar_form_group">
+                <label for="amar_cat_age" class="amar_form_label">Usia Kucing</label>
+                <input type="text" id="amar_cat_age" name="cat_age" class="amar_form_input" placeholder="Contoh: 2 tahun 3 bulan">
+                <span class="amar_form_error_msg"></span>
+              </div>
+            </div>
+
+            <!-- Pilihan Layanan Utama -->
+            <div class="amar_form_group">
+              <label for="amar_booking_service" class="amar_form_label">Pilih Layanan Utama <span class="amar_form_required">*</span></label>
+              <select id="amar_booking_service" name="service" class="amar_form_select" required>
+                <option value="">Pilih layanan...</option>
+                <option value="grooming">Grooming</option>
+                <option value="hotel">Cat Hotel</option>
+                <option value="klinik">Klinik / Konsultasi</option>
+              </select>
+              <span class="amar_form_error_msg"></span>
+            </div>
+
+            <!-- Field Kondisional: Grooming -->
+            <div id="amar_booking_grooming_fields" class="amar_conditional_field">
+              <div class="amar_form_row">
+                <div class="amar_form_group">
+                  <label for="amar_booking_grooming_package" class="amar_form_label">Paket Grooming</label>
+                  <select id="amar_booking_grooming_package" name="grooming_package" class="amar_form_select">
+                    <option value="basic">Basic Fresh Bath</option>
+                    <option value="medicated">Anti-Flea &amp; Medicated</option>
+                    <option value="silky">Silky Spa &amp; Degreasing</option>
+                    <option value="lioncut">Sanitary &amp; Lion Cut</option>
+                  </select>
+                  <span class="amar_form_error_msg"></span>
+                </div>
+                <div class="amar_form_group">
+                  <label for="amar_booking_fur_length" class="amar_form_label">Panjang Bulu</label>
+                  <select id="amar_booking_fur_length" name="fur_length" class="amar_form_select">
+                    <option value="pendek">Bulu Pendek</option>
+                    <option value="sedang">Bulu Sedang</option>
+                    <option value="panjang">Bulu Panjang</option>
+                  </select>
+                  <span class="amar_form_error_msg"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Field Kondisional: Cat Hotel -->
+            <div id="amar_booking_hotel_fields" class="amar_conditional_field">
+              <div class="amar_form_row">
+                <div class="amar_form_group">
+                  <label for="amar_booking_room" class="amar_form_label">Tipe Kamar</label>
+                  <select id="amar_booking_room" name="room_type" class="amar_form_select">
+                    <option value="standard">Standard Cozy Suite</option>
+                    <option value="deluxe">Deluxe Glass Cabin</option>
+                    <option value="vip">VIP Private Villa</option>
+                  </select>
+                  <span class="amar_form_error_msg"></span>
+                </div>
+                <div class="amar_form_group">
+                  <label for="amar_booking_nights" class="amar_form_label">Jumlah Malam</label>
+                  <input type="number" id="amar_booking_nights" name="nights" class="amar_form_input" min="1" max="30" value="1">
+                  <span class="amar_form_error_msg"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Field Kondisional: Klinik -->
+            <div id="amar_booking_clinic_fields" class="amar_conditional_field">
+              <div class="amar_form_group">
+                <label for="amar_booking_clinic_service" class="amar_form_label">Jenis Keluhan / Layanan Medis</label>
+                <select id="amar_booking_clinic_service" name="clinic_service" class="amar_form_select">
+                  <option value="checkup">Pemeriksaan Kesehatan</option>
+                  <option value="vaksin">Vaksinasi</option>
+                  <option value="steril">Sterilisasi</option>
+                  <option value="gigi">Scaling Gigi</option>
+                  <option value="kulit">Penanganan Kulit/Jamur</option>
+                  <option value="nutrisi">Konsultasi Nutrisi</option>
+                </select>
+                <span class="amar_form_error_msg"></span>
+              </div>
+            </div>
+
+            <!-- Baris Tanggal & Jam Kedatangan -->
+            <div class="amar_form_row">
+              <div class="amar_form_group">
+                <label for="amar_visit_date" class="amar_form_label">Tanggal Kunjungan <span class="amar_form_required">*</span></label>
+                <input type="date" id="amar_visit_date" name="visit_date" class="amar_form_input" required>
+                <span class="amar_form_error_msg"></span>
+              </div>
+              <div class="amar_form_group">
+                <label for="amar_visit_time" class="amar_form_label">Jam Kedatangan <span class="amar_form_required">*</span></label>
+                <select id="amar_visit_time" name="visit_time" class="amar_form_select" required>
+                  <option value="">Pilih jam kedatangan...</option>
+                  <option value="08:00">08:00 WIB</option>
+                  <option value="08:30">08:30 WIB</option>
+                  <option value="09:00">09:00 WIB</option>
+                  <option value="09:30">09:30 WIB</option>
+                  <option value="10:00">10:00 WIB</option>
+                  <option value="10:30">10:30 WIB</option>
+                  <option value="11:00">11:00 WIB</option>
+                  <option value="11:30">11:30 WIB</option>
+                  <option value="12:00">12:00 WIB</option>
+                  <option value="12:30">12:30 WIB</option>
+                  <option value="13:00">13:00 WIB</option>
+                  <option value="13:30">13:30 WIB</option>
+                  <option value="14:00">14:00 WIB</option>
+                  <option value="14:30">14:30 WIB</option>
+                  <option value="15:00">15:00 WIB</option>
+                  <option value="15:30">15:30 WIB</option>
+                  <option value="16:00">16:00 WIB</option>
+                  <option value="16:30">16:30 WIB</option>
+                  <option value="17:00">17:00 WIB</option>
+                  <option value="17:30">17:30 WIB</option>
+                  <option value="18:00">18:00 WIB</option>
+                  <option value="18:30">18:30 WIB</option>
+                  <option value="19:00">19:00 WIB</option>
+                </select>
+                <span class="amar_form_error_msg"></span>
+              </div>
+            </div>
+
+            <!-- Catatan Khusus -->
+            <div class="amar_form_group">
+              <label for="amar_notes" class="amar_form_label">Catatan Khusus</label>
+              <textarea id="amar_notes" name="notes" class="amar_form_textarea" placeholder="Contoh: kucing pemalu, alergi bahan tertentu, dll."></textarea>
+              <span class="amar_form_error_msg"></span>
+            </div>
+
+            <!-- Tombol Submit -->
+            <button type="submit" class="amar_btn amar_btn_primary" style="width:100%">Kirim Reservasi</button>
+          </form>
+        </div>
+
+        <!-- Kolom Kanan: Informasi Penting & Kontak -->
+        <div class="amar_fade_up">
+          <div class="amar_card amar_mb_md">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80" alt="Kucing tenang di PawCare Tasikmalaya" class="amar_card_img" loading="lazy" onerror="this.style.display='none'">
+            <span class="amar_eyebrow">Panduan Kedatangan</span>
+            <h3 class="amar_mb_sm">Informasi Penting</h3>
+            <p class="amar_mb_sm">Agar proses check-in dan perawatan anabul berjalan tenang tanpa stres, mohon perhatikan beberapa ketentuan berikut:</p>
+
+            <ul class="amar_terms_list">
+              <li class="amar_terms_item">
+                <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Tim resepsionis kami akan mengonfirmasi jadwal dan ketersediaan slot melalui WhatsApp maksimal dalam <strong>1&times;24 jam</strong>.</span>
+              </li>
+              <li class="amar_terms_item">
+                <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Wajib membawa <strong>buku vaksinasi</strong> untuk layanan Cat Hotel, vaksinasi lanjutan, maupun tindakan medis tertentu.</span>
+              </li>
+              <li class="amar_terms_item">
+                <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Harap datang <strong>15 menit lebih awal</strong> sebelum jam reservasi agar kucing sempat beradaptasi dengan suasana ruang tunggu.</span>
+              </li>
+              <li class="amar_terms_item">
+                <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Gunakan <strong>pet carrier / tas kucing yang aman</strong> saat tiba di klinik demi keselamatan dan kenyamanan bersama.</span>
+              </li>
+              <li class="amar_terms_item">
+                <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Untuk layanan Cat Hotel, tersedia diskon <strong>Long Stay 10%</strong> bagi penginapan minimal 7 malam berturut-turut.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kartu Jam Operasional & Kontak -->
+          <div class="amar_card">
+            <h4 class="amar_mb_sm">Kontak &amp; Jam Operasional</h4>
+
+            <div class="amar_contact_info_item">
+              <div class="amar_contact_info_icon">
+                <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div class="amar_contact_info_text">
+                <h4>Jam Operasional</h4>
+                <p>Senin – Minggu, 08.00 – 20.00 WIB<br>IGD Kucing 24 Jam via Reservasi</p>
+              </div>
+            </div>
+
+            <div class="amar_contact_info_item">
+              <div class="amar_contact_info_icon">
+                <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="amar_contact_info_text">
+                <h4>WhatsApp &amp; Telepon</h4>
+                <p><a href="tel:+6281917152528">+62 819-1715-2528</a></p>
+              </div>
+            </div>
+
+            <div class="amar_contact_info_item">
+              <div class="amar_contact_info_icon">
+                <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="amar_contact_info_text">
+                <h4>Email</h4>
+                <p><a href="mailto:kumpulan4321@gmail.com">kumpulan4321@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div class="amar_contact_info_item" style="margin-bottom:0;">
+              <div class="amar_contact_info_icon">
+                <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="amar_contact_info_text">
+                <h4>Alamat Klinik &amp; Hotel</h4>
+                <p>Jl. Siliwangi No. 84, Kahuripan, Kec. Tawang, Kota Tasikmalaya, Jawa Barat 46115</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BOOKING CONFIRMATION MODAL ========== -->
+  <div id="amar_booking_modal" class="amar_modal_overlay" role="dialog" aria-modal="true" aria-labelledby="amar_booking_modal_title">
+    <div class="amar_modal">
+      <button type="button" class="amar_modal_close" aria-label="Tutup">&times;</button>
+
+      <div class="amar_text_center">
+        <div class="amar_success_icon">
+          <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h3 id="amar_booking_modal_title" style="padding-right:0;">Reservasi Berhasil Dikirim!</h3>
+      </div>
+
+      <div class="amar_booking_code">
+        <span style="display:block;font-family:var(--amar-font-body);font-size:0.75rem;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;color:var(--amar-text-secondary);margin-bottom:4px;">Kode Booking</span>
+        <span id="amar_booking_code">PAW-2026-0000</span>
+      </div>
+
+      <div id="amar_booking_summary_content" class="amar_booking_summary"></div>
+
+      <p class="amar_text_center amar_mb_md" style="font-size:0.9rem;">Tim kami akan menghubungi Anda via WhatsApp dalam 1&times;24 jam untuk konfirmasi.</p>
+
+      <div class="amar_btn_group" style="justify-content:center;">
+        <button type="button" id="amar_copy_booking" class="amar_btn amar_btn_secondary">Salin Ringkasan Booking</button>
+        <button type="button" id="amar_print_booking" class="amar_btn amar_btn_primary">Cetak / Simpan PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="amar_footer">
+    <div class="amar_container">
+      <div class="amar_footer_grid">
+        <!-- Brand -->
+        <div class="amar_footer_brand">
+          <a href="index.html" class="amar_logo">
+            <svg class="amar_icon" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><path d="M6 28V14l4-8 3 5h10l3-5 4 8v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/></svg>
+            PawCare
+          </a>
+          <p>Klinik kucing butik dengan standar perawatan tertinggi di Tasikmalaya. Lingkungan tenang, khusus kucing, tanpa stres.</p>
+        </div>
+        <!-- Links -->
+        <div>
+          <h4 class="amar_footer_heading">Tautan Cepat</h4>
+          <div class="amar_footer_links">
+            <a href="index.html">Beranda</a>
+            <a href="about.html">Tentang Kami</a>
+            <a href="grooming.html">Grooming</a>
+            <a href="hotel.html">Cat Hotel</a>
+            <a href="clinic.html">Klinik</a>
+            <a href="gallery.html">Galeri</a>
+            <a href="care-guide.html">Panduan</a>
+            <a href="contact.html">Kontak</a>
+            <a href="booking.html">Reservasi</a>
+          </div>
+        </div>
+        <!-- Hours & Address -->
+        <div>
+          <h4 class="amar_footer_heading">Jam &amp; Lokasi</h4>
+          <div class="amar_footer_links">
+            <p style="color:rgba(255,255,255,0.6);font-size:0.9rem;margin-bottom:8px">Senin – Minggu<br>08.00 – 20.00 WIB</p>
+            <p style="color:rgba(255,255,255,0.6);font-size:0.9rem">IGD Kucing 24 Jam<br>(via Reservasi)</p>
+            <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;margin-top:12px">Jl. Siliwangi No. 84, Kahuripan, Kec. Tawang, Kota Tasikmalaya, Jawa Barat 46115</p>
+          </div>
+        </div>
+        <!-- Contact -->
+        <div>
+          <h4 class="amar_footer_heading">Hubungi Kami</h4>
+          <div class="amar_footer_links">
+            <a href="mailto:kumpulan4321@gmail.com">kumpulan4321@gmail.com</a>
+            <a href="tel:+6281917152528">+62 819-1715-2528</a>
+            <a href="contact.html">Kirim Pesan</a>
+          </div>
+        </div>
+      </div>
+      <div class="amar_footer_bottom">
+        <p>&copy; 2026 PawCare Tasikmalaya &mdash; Dibuat oleh Amar Ramdani (NIM: 2503010084) | kumpulan4321@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="amar_back_to_top" aria-label="Kembali ke atas">
+    <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 1C6.5 1 5 3 5 3l1 4c0 0 1-1 3-1s3 1 3 1l1-4C13 3 11.5 1 9 1zM9 9c-3 0-5 2-5 5v7c0 1.1.9 2 2 2h6c1.1 0 2-.9 2-2v-7c0-3-2-5-5-5zM7 15a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM11 15a1 1 0 1 1 0-2 1 1 0 0 1 0 2z" fill="currentColor" transform="translate(3,0)"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

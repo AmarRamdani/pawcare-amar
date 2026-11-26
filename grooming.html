@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Layanan grooming kucing profesional di PawCare Tasikmalaya. Perawatan bulu dengan produk hypoallergenic, sampo medis, dan teknik low-stress handling.">
+  <meta name="author" content="Amar Ramdani">
+  <title>Layanan Grooming Kucing — PawCare | Cat Clinic, Grooming &amp; Hotel</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    @media (min-width: 768px) {
+      .amar_grooming_process_col .amar_process_steps {
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header id="amar_header">
+    <div class="amar_container amar_header_inner">
+      <a href="index.html" class="amar_logo">
+        <svg class="amar_icon" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><path d="M6 28V14l4-8 3 5h10l3-5 4 8v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="14" cy="21" r="2"/><circle cx="22" cy="21" r="2"/><path d="M15 27c1.5 1.5 4.5 1.5 6 0" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
+        PawCare
+      </a>
+      <nav class="amar_nav">
+        <a href="index.html" class="amar_nav_link">Beranda</a>
+        <a href="about.html" class="amar_nav_link">Tentang</a>
+        <a href="grooming.html" class="amar_nav_link amar_nav_active">Grooming</a>
+        <a href="hotel.html" class="amar_nav_link">Cat Hotel</a>
+        <a href="clinic.html" class="amar_nav_link">Klinik</a>
+        <a href="gallery.html" class="amar_nav_link">Galeri</a>
+        <a href="care-guide.html" class="amar_nav_link">Panduan</a>
+        <a href="contact.html" class="amar_nav_link">Kontak</a>
+        <a href="booking.html" class="amar_btn amar_btn_primary amar_btn_sm amar_nav_cta amar_nav_cta_desktop">Reservasi</a>
+      </nav>
+      <button id="amar_hamburger" class="amar_hamburger" aria-label="Menu">
+        <span class="amar_hamburger_line"></span>
+        <span class="amar_hamburger_line"></span>
+        <span class="amar_hamburger_line"></span>
+      </button>
+    </div>
+  </header>
+  <!-- Mobile Nav Overlay -->
+  <div id="amar_mobile_nav" class="amar_mobile_nav">
+    <a href="index.html" class="amar_nav_link">Beranda</a>
+    <a href="about.html" class="amar_nav_link">Tentang</a>
+    <a href="grooming.html" class="amar_nav_link amar_nav_active">Grooming</a>
+    <a href="hotel.html" class="amar_nav_link">Cat Hotel</a>
+    <a href="clinic.html" class="amar_nav_link">Klinik</a>
+    <a href="gallery.html" class="amar_nav_link">Galeri</a>
+    <a href="care-guide.html" class="amar_nav_link">Panduan</a>
+    <a href="contact.html" class="amar_nav_link">Kontak</a>
+    <a href="booking.html" class="amar_btn amar_btn_primary">Reservasi</a>
+  </div>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- ========== 1. PAGE HEADER ========== -->
+    <section class="amar_page_header">
+      <div class="amar_container amar_fade_up">
+        <nav class="amar_breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span class="amar_breadcrumb_sep">/</span>
+          <span>Layanan Grooming</span>
+        </nav>
+        <span class="amar_eyebrow">Gentle Care, Serene Stay</span>
+        <h1>Layanan Grooming Kucing</h1>
+        <p>Perawatan bulu profesional dengan produk hypoallergenic dan teknik low-stress handling untuk kucing Anda.</p>
+      </div>
+    </section>
+
+    <!-- ========== 2 & 3. FILTER INTERAKTIF & PAKET GROOMING ========== -->
+    <section class="amar_section">
+      <div class="amar_container">
+        <div class="amar_section_title amar_fade_up">
+          <span class="amar_eyebrow">Pilihan Paket Perawatan</span>
+          <h2>Paket Grooming Khusus Kucing</h2>
+          <p>Setiap sesi dilakukan oleh groomer bersertifikat di ruang khusus bebas anjing agar anabul tetap tenang dan nyaman.</p>
+        </div>
+
+        <!-- Filter Interaktif -->
+        <div class="amar_filter_bar amar_fade_up" data-amar-target=".amar_grooming_card_wrapper">
+          <button type="button" class="amar_filter_btn amar_is_active" data-amar-filter="all">Semua Paket</button>
+          <button type="button" class="amar_filter_btn" data-amar-filter="rutin">Perawatan Rutin</button>
+          <button type="button" class="amar_filter_btn" data-amar-filter="medis">Medis &amp; Jamur</button>
+          <button type="button" class="amar_filter_btn" data-amar-filter="styling">Styling</button>
+        </div>
+
+        <!-- Grid 4 Paket Grooming -->
+        <div class="amar_grid_2" style="align-items: stretch;">
+
+          <!-- Paket 1: Basic Fresh Bath -->
+          <div class="amar_grooming_card_wrapper amar_fade_up" data-amar-category="rutin">
+            <article class="amar_card amar_price_card" style="height: 100%; display: flex; flex-direction: column;">
+              <img
+                src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+                alt="Kucing domestik bersih dan segar setelah paket Basic Fresh Bath"
+                class="amar_card_img"
+                loading="lazy"
+                onerror="this.style.display='none'">
+              <span class="amar_stage_badge">Perawatan Rutin</span>
+              <h3>Basic Fresh Bath</h3>
+              <div class="amar_price_amount">Rp 75.000 <span class="amar_price_unit">/ sesi</span></div>
+              <p>Mandi dengan sampo lembut hypoallergenic, bersihkan telinga, potong kuku, blow dry rendah bising. Cocok untuk kucing domestik dengan bulu pendek hingga sedang.</p>
+              <ul class="amar_price_features">
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Sampo lembut bebas sulfat &amp; pewangi keras</span>
+                </li>
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Pembersihan telinga, area mata &amp; potong kuku</span>
+                </li>
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Pengeringan dengan blower low-noise khusus kucing</span>
+                </li>
+              </ul>
+              <div style="margin-top: auto;">
+                <a href="booking.html?layanan=grooming&amp;paket=basic" class="amar_btn amar_btn_primary amar_grooming_book_btn" data-amar-paket="basic" style="width: 100%;">Booking Paket Ini</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Paket 2: Anti-Flea & Medicated Bath -->
+          <div class="amar_grooming_card_wrapper amar_fade_up" data-amar-category="medis">
+            <article class="amar_card amar_price_card" style="height: 100%; display: flex; flex-direction: column;">
+              <img
+                src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=800&q=80"
+                alt="Kucing menjalani perawatan kulit dan mandi medis anti kutu di PawCare"
+                class="amar_card_img"
+                loading="lazy"
+                onerror="this.style.display='none'">
+              <span class="amar_stage_badge">Medis &amp; Jamur</span>
+              <h3>Anti-Flea &amp; Medicated Bath</h3>
+              <div class="amar_price_amount">Rp 110.000 <span class="amar_price_unit">/ sesi</span></div>
+              <p>Penanganan kutu, tungau, dan jamur ringan dengan sampo medis. Termasuk pemeriksaan kondisi kulit dan konsultasi singkat dengan groomer medis.</p>
+              <ul class="amar_price_features">
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Sampo medis anti-kutu &amp; anti-jamur formulasi dokter hewan</span>
+                </li>
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Pemeriksaan kulit menyeluruh &amp; deteksi tungau telinga</span>
+                </li>
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Konsultasi perawatan lanjutan bersama tim medis</span>
+                </li>
+              </ul>
+              <div style="margin-top: auto;">
+                <a href="booking.html?layanan=grooming&amp;paket=medicated" class="amar_btn amar_btn_primary amar_grooming_book_btn" data-amar-paket="medicated" style="width: 100%;">Booking Paket Ini</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Paket 3: Silky Spa & Degreasing -->
+          <div class="amar_grooming_card_wrapper amar_fade_up" data-amar-category="rutin">
+            <article class="amar_card amar_price_card amar_price_featured" style="height: 100%; display: flex; flex-direction: column;">
+              <img
+                src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?auto=format&fit=crop&w=800&q=80"
+                alt="Kucing ras bulu panjang mengembang sempurna setelah Silky Spa dan Degreasing"
+                class="amar_card_img"
+                loading="lazy"
+                onerror="this.style.display='none'">
+              <span class="amar_stage_badge">Perawatan Rutin</span>
+              <h3>Silky Spa &amp; Degreasing</h3>
+              <div class="amar_price_amount">Rp 145.000 <span class="amar_price_unit">/ sesi</span></div>
+              <p>Khusus ras bulu panjang (Persia, Maine Coon, Ragdoll). Deep cleansing dengan degreaser, conditioner anti-kusut, sisir undercoat menyeluruh. Hasil bulu mengembang sempurna.</p>
+              <ul class="amar_price_features">
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Deep degreasing untuk mengatasi stud tail &amp; bulu berminyak</span>
+                </li>
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Conditioner sutra anti-kusut &amp; pengurang kerontokan</span>
+                </li>
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>De-shedding &amp; penyisiran lapisan undercoat hingga tuntas</span>
+                </li>
+              </ul>
+              <div style="margin-top: auto;">
+                <a href="booking.html?layanan=grooming&amp;paket=silky" class="amar_btn amar_btn_primary amar_grooming_book_btn" data-amar-paket="silky" style="width: 100%;">Booking Paket Ini</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Paket 4: Sanitary & Lion Cut Styling -->
+          <div class="amar_grooming_card_wrapper amar_fade_up" data-amar-category="styling">
+            <article class="amar_card amar_price_card" style="height: 100%; display: flex; flex-direction: column;">
+              <img
+                src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=800&q=80"
+                alt="Kucing dengan tampilan rapi setelah Sanitary Trim dan Lion Cut Styling"
+                class="amar_card_img"
+                loading="lazy"
+                onerror="this.style.display='none'">
+              <span class="amar_stage_badge">Styling</span>
+              <h3>Sanitary &amp; Lion Cut Styling</h3>
+              <div class="amar_price_amount">Rp 165.000 <span class="amar_price_unit">/ sesi</span></div>
+              <p>Rapikan bulu area sensitif (perut, telapak, pantat) atau full lion cut styling. Ideal untuk kucing dengan bulu kusut parah atau di musim panas.</p>
+              <ul class="amar_price_features">
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Sanitary trim higienis untuk area perut, paw &amp; belakang</span>
+                </li>
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Full lion cut atau teddy bear trim menggunakan clipper hening</span>
+                </li>
+                <li class="amar_price_feature_item">
+                  <svg class="amar_icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Termasuk mandi bersih, potong kuku &amp; pembersihan telinga</span>
+                </li>
+              </ul>
+              <div style="margin-top: auto;">
+                <a href="booking.html?layanan=grooming&amp;paket=lioncut" class="amar_btn amar_btn_primary amar_grooming_book_btn" data-amar-paket="lioncut" style="width: 100%;">Booking Paket Ini</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. TABEL PERBANDINGAN ========== -->
+    <section class="amar_section amar_section_alt">
+      <div class="amar_container">
+        <div class="amar_section_title amar_fade_up">
+          <span class="amar_eyebrow">Rincian Layanan</span>
+          <h2>Perbandingan Fasilitas Paket</h2>
+          <p>Bandingkan cakupan perawatan pada setiap paket untuk memilih layanan yang paling sesuai bagi kondisi bulu dan kulit kucing Anda.</p>
+        </div>
+
+        <div class="amar_table_wrapper amar_fade_up">
+          <table class="amar_table">
+            <thead>
+              <tr>
+                <th>Fasilitas</th>
+                <th>Basic</th>
+                <th>Medicated</th>
+                <th>Silky Spa</th>
+                <th>Lion Cut</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mandi &amp; Sampo</td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+              </tr>
+              <tr>
+                <td>Potong Kuku</td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+              </tr>
+              <tr>
+                <td>Bersihkan Telinga</td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+              </tr>
+              <tr>
+                <td>Blow Dry Low-Noise</td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+              </tr>
+              <tr>
+                <td>Sampo Medis Anti-Kutu</td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+              </tr>
+              <tr>
+                <td>Pemeriksaan Kulit</td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+              </tr>
+              <tr>
+                <td>Degreasing &amp; Conditioner</td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+              </tr>
+              <tr>
+                <td>Sisir Undercoat</td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+              </tr>
+              <tr>
+                <td>Potong/Styling Bulu</td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+              </tr>
+              <tr>
+                <td>Sanitary Trim</td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_x" viewBox="0 0 24 24" aria-label="Tidak termasuk"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td>
+                <td><svg class="amar_icon amar_icon_check" viewBox="0 0 24 24" aria-label="Termasuk"><polyline points="20 6 9 17 4 12"/></svg></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. ADD-ON & PROSES GROOMING ========== -->
+    <section class="amar_section">
+      <div class="amar_container">
+        <div class="amar_grid_2" style="align-items: start;">
+
+          <!-- Kolom Kiri: Layanan Tambahan (Add-On) -->
+          <div class="amar_fade_up">
+            <span class="amar_eyebrow">Perawatan Ekstra</span>
+            <h2 class="amar_mb_sm">Layanan Add-On</h2>
+            <p class="amar_mb_md">Lengkapi sesi grooming dengan perawatan tambahan sesuai kebutuhan spesifik kucing kesayangan Anda.</p>
+
+            <div class="amar_addon_list">
+              <div class="amar_addon_item">
+                <span class="amar_addon_name">Ear Deep Cleaning</span>
+                <span class="amar_addon_price">+Rp 15.000</span>
+              </div>
+              <div class="amar_addon_item">
+                <span class="amar_addon_name">Teeth Brushing</span>
+                <span class="amar_addon_price">+Rp 20.000</span>
+              </div>
+              <div class="amar_addon_item">
+                <span class="amar_addon_name">Nail Cap Application (20 pcs)</span>
+                <span class="amar_addon_price">+Rp 35.000</span>
+              </div>
+              <div class="amar_addon_item">
+                <span class="amar_addon_name">Flea Spot-On Treatment</span>
+                <span class="amar_addon_price">+Rp 45.000</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Proses Grooming 4 Langkah -->
+          <div class="amar_grooming_process_col amar_fade_up">
+            <span class="amar_eyebrow">Alur Perawatan</span>
+            <h2 class="amar_mb_sm">Proses Grooming Kami</h2>
+            <p class="amar_mb_md">Standar operasional terstruktur untuk memastikan kenyamanan, kebersihan, dan keamanan kucing selama sesi berlangsung.</p>
+
+            <div class="amar_process_steps">
+              <div class="amar_card amar_process_step">
+                <div class="amar_process_step_num">1</div>
+                <h4>Pemeriksaan Kondisi</h4>
+                <p>Cek kulit, bulu, telinga, dan kuku sebelum grooming dimulai.</p>
+              </div>
+              <div class="amar_card amar_process_step">
+                <div class="amar_process_step_num">2</div>
+                <h4>Mandi &amp; Perawatan</h4>
+                <p>Proses mandi dengan produk sesuai kondisi kucing.</p>
+              </div>
+              <div class="amar_card amar_process_step">
+                <div class="amar_process_step_num">3</div>
+                <h4>Pengeringan</h4>
+                <p>Blow dry dengan dryer low-noise khusus kucing.</p>
+              </div>
+              <div class="amar_card amar_process_step">
+                <div class="amar_process_step_num">4</div>
+                <h4>Finishing Touch</h4>
+                <p>Potong kuku, bersihkan telinga, dan semprot parfum pet-safe.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. CTA BANNER ========== -->
+    <section class="amar_section">
+      <div class="amar_container">
+        <div class="amar_cta_banner amar_fade_up">
+          <h2>Siap Memanjakan Kucing Anda?</h2>
+          <p>Jadwalkan sesi grooming low-stress bersama groomer berpengalaman kami di PawCare Tasikmalaya.</p>
+          <a href="booking.html" class="amar_btn">Reservasi Sekarang</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="amar_footer">
+    <div class="amar_container">
+      <div class="amar_footer_grid">
+        <!-- Brand -->
+        <div class="amar_footer_brand">
+          <a href="index.html" class="amar_logo">
+            <svg class="amar_icon" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><path d="M6 28V14l4-8 3 5h10l3-5 4 8v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/></svg>
+            PawCare
+          </a>
+          <p>Klinik kucing butik dengan standar perawatan tertinggi di Tasikmalaya. Lingkungan tenang, khusus kucing, tanpa stres.</p>
+        </div>
+        <!-- Links -->
+        <div>
+          <h4 class="amar_footer_heading">Tautan Cepat</h4>
+          <div class="amar_footer_links">
+            <a href="index.html">Beranda</a>
+            <a href="about.html">Tentang Kami</a>
+            <a href="grooming.html">Grooming</a>
+            <a href="hotel.html">Cat Hotel</a>
+            <a href="clinic.html">Klinik</a>
+            <a href="gallery.html">Galeri</a>
+            <a href="care-guide.html">Panduan</a>
+            <a href="contact.html">Kontak</a>
+            <a href="booking.html">Reservasi</a>
+          </div>
+        </div>
+        <!-- Hours & Address -->
+        <div>
+          <h4 class="amar_footer_heading">Jam &amp; Lokasi</h4>
+          <div class="amar_footer_links">
+            <p style="color:rgba(255,255,255,0.6);font-size:0.9rem;margin-bottom:8px">Senin – Minggu<br>08.00 – 20.00 WIB</p>
+            <p style="color:rgba(255,255,255,0.6);font-size:0.9rem">IGD Kucing 24 Jam<br>(via Reservasi)</p>
+            <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;margin-top:12px">Jl. Siliwangi No. 84, Kahuripan, Kec. Tawang, Kota Tasikmalaya, Jawa Barat 46115</p>
+          </div>
+        </div>
+        <!-- Contact -->
+        <div>
+          <h4 class="amar_footer_heading">Hubungi Kami</h4>
+          <div class="amar_footer_links">
+            <a href="mailto:kumpulan4321@gmail.com">kumpulan4321@gmail.com</a>
+            <a href="tel:+6281917152528">+62 819-1715-2528</a>
+            <a href="contact.html">Kirim Pesan</a>
+          </div>
+        </div>
+      </div>
+      <div class="amar_footer_bottom">
+        <p>&copy; 2026 PawCare Tasikmalaya &mdash; Dibuat oleh Amar Ramdani (NIM: 2503010084) | kumpulan4321@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="amar_back_to_top" aria-label="Kembali ke atas">
+    <svg class="amar_icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 1C6.5 1 5 3 5 3l1 4c0 0 1-1 3-1s3 1 3 1l1-4C13 3 11.5 1 9 1zM9 9c-3 0-5 2-5 5v7c0 1.1.9 2 2 2h6c1.1 0 2-.9 2-2v-7c0-3-2-5-5-5zM7 15a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM11 15a1 1 0 1 1 0-2 1 1 0 0 1 0 2z" fill="currentColor" transform="translate(3,0)"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
